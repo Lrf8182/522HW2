@@ -91,9 +91,19 @@ BANK_FEATURES = [
 ]
 CLASS_NAMES = ["Benign", "Malignant"]
 
-sns.set_theme(style="whitegrid", context="notebook")
-plt.rcParams["figure.dpi"] = 110
-plt.rcParams["savefig.dpi"] = 150
+sns.set_theme(style="whitegrid", context="paper")
+plt.rcParams.update(
+    {
+        "figure.dpi": 120,
+        "savefig.dpi": 140,
+        "font.size": 8,
+        "axes.titlesize": 9,
+        "axes.labelsize": 8,
+        "xtick.labelsize": 7,
+        "ytick.labelsize": 7,
+        "legend.fontsize": 7,
+    }
+)
 
 
 def _quiet() -> None:
@@ -560,7 +570,7 @@ def run_wdbc(X, y, n_runs=N_RUNS_WDBC, n_jobs=8, seed=SEED):
     else:
         from joblib import Parallel, delayed
 
-        results = Parallel(n_jobs=jobs, backend="loky", verbose=10)(
+        results = Parallel(n_jobs=jobs, backend="loky", verbose=0)(
             delayed(one_wdbc_replicate)(X, y, seed + i) for i in range(n_runs)
         )
     elapsed = time.perf_counter() - t0
@@ -658,7 +668,7 @@ def run_bank(X, y, n_runs=N_RUNS_BANK, n_jobs=8, seed=SEED):
     else:
         from joblib import Parallel, delayed
 
-        replicates = Parallel(n_jobs=n_jobs, backend="loky", verbose=10)(
+        replicates = Parallel(n_jobs=n_jobs, backend="loky", verbose=0)(
             delayed(one_bank_replicate)(X, y, seed + i) for i in range(n_runs)
         )
     elapsed = time.perf_counter() - t0
@@ -749,7 +759,7 @@ def paired_metric_diff(results, method_a, method_b, split, metric):
 
 
 def plot_roc(curve_train, curve_test, title, filename):
-    fig, ax = plt.subplots(figsize=(5.4, 4.6))
+    fig, ax = plt.subplots(figsize=(3.15, 2.7))
     for curve, name in ((curve_train, "Training"), (curve_test, "Test")):
         fpr, tpr, _ = roc_curve(curve["y"], curve["score"], pos_label=1)
         auc = roc_auc_score(curve["y"], curve["score"])
@@ -768,7 +778,7 @@ def plot_roc(curve_train, curve_test, title, filename):
 
 
 def plot_confusion(curve_train, curve_test, title, filename):
-    fig, axes = plt.subplots(1, 2, figsize=(8.6, 3.7))
+    fig, axes = plt.subplots(1, 2, figsize=(4.6, 2.05))
     for ax, curve, name in (
         (axes[0], curve_train, "Training"),
         (axes[1], curve_test, "Test"),
@@ -794,7 +804,7 @@ def plot_confusion(curve_train, curve_test, title, filename):
 
 
 def plot_inertias(inertias, title, filename):
-    fig, ax = plt.subplots(figsize=(7.2, 3.6))
+    fig, ax = plt.subplots(figsize=(4.8, 1.7))
     restarts = np.arange(1, len(inertias) + 1)
     ax.bar(restarts, inertias, color="#4c78a8", width=0.8)
     ax.axhline(
@@ -815,7 +825,7 @@ def plot_inertias(inertias, title, filename):
 
 def plot_comparison(summary, filename="q1_test_comparison.png"):
     test = summary[summary["split"] == "test"]
-    fig, ax = plt.subplots(figsize=(8.2, 4.4))
+    fig, ax = plt.subplots(figsize=(6.1, 2.55))
     x = np.arange(len(METRIC_COLS))
     width = 0.18
     colors = ["#1f77b4", "#ff7f0e", "#2ca02c", "#9467bd"]
@@ -855,7 +865,7 @@ def plot_comparison(summary, filename="q1_test_comparison.png"):
 
 def plot_learning_curves(bank, filename="q2_learning_curve.png"):
     sizes = bank["sizes"]
-    fig, ax = plt.subplots(figsize=(7.4, 4.6))
+    fig, ax = plt.subplots(figsize=(6.1, 2.35))
     for key, label, color in (
         ("passive", "Passive learning", "#1f77b4"),
         ("active", "Active learning", "#ff7f0e"),
