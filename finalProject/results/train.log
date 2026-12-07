@@ -1,0 +1,316 @@
+Reading and resizing 6783 train images to 256x256
+  train: 1000/6783
+  train: 2000/6783
+  train: 3000/6783
+  train: 4000/6783
+  train: 5000/6783
+  train: 6000/6783
+  train: 6783/6783
+  cached train in 8.5s
+Reading and resizing 1432 test images to 256x256
+  test: 1000/1432
+  test: 1432/1432
+  cached test in 1.7s
+Class counts (train / val / test), val is 20% of each training class:
+  buildings     388    97   106
+  desert       1556   389   396
+  forest         45    11     8
+  glacier       800   200   231
+  mountain     1159   290   290
+  sea          1187   297   325
+  street        291    73    76
+Exploration figures written to C:\Users\Lrf81\Desktop\电脑右边\522\Homework 2 Data\finalProject\figures
+Smoke test: EfficientNetB0, one epoch, stratified handful of images
+Building EfficientNetB0 with ImageNet weights
+  penultimate features: 1280-d from 'top_dropout'
+  trainable parameters: 0    frozen parameters: 4,049,571
+Loading cached train arrays (6783 images)
+Loading cached test arrays (1432 images)
+Class counts (train / val / test), val is 20% of each training class:
+  buildings     388    97   106
+  desert       1556   389   396
+  forest         45    11     8
+  glacier       800   200   231
+  mountain     1159   290   290
+  sea          1187   297   325
+  street        291    73    76
+Smoke test: EfficientNetB0, one epoch, stratified handful of images
+Building EfficientNetB0 with ImageNet weights
+  penultimate features: 1280-d from 'top_dropout'
+  trainable parameters: 330,247    frozen parameters: 4,050,083
+  freeze check passed: backbone weights are unchanged after one optimizer step
+  augmentation variation std=3.294
+  smoke loss=2.3060  val macro F1=0.5857
+Smoke test passed
+========================================================================
+Start 2026-12-07 00:22:27  device=NVIDIA GeForce RTX 4060 Laptop GPU
+Loading cached train arrays (6783 images)
+Loading cached test arrays (1432 images)
+Class counts (train / val / test), val is 20% of each training class:
+  buildings     388    97   106
+  desert       1556   389   396
+  forest         45    11     8
+  glacier       800   200   231
+  mountain     1159   290   290
+  sea          1187   297   325
+  street        291    73    76
+Building EfficientNetB0 with ImageNet weights
+  penultimate features: 1280-d from 'top_dropout'
+  trainable parameters: 330,247    frozen parameters: 4,050,083
+  freeze check passed: backbone weights are unchanged after one optimizer step
+  class weights: buildings=2.00, desert=0.50, forest=17.23, glacier=0.97, mountain=0.67, sea=0.65, street=2.66
+  EfficientNetB0 epoch 1: 40.0s  loss=1.0042  val_loss=0.7908  acc=0.8516  val_acc=0.9153
+  EfficientNetB0 epoch 2: 30.9s  loss=0.8026  val_loss=0.7738  acc=0.8972  val_acc=0.8983
+  EfficientNetB0 epoch 3: 29.9s  loss=0.6715  val_loss=0.7686  acc=0.9160  val_acc=0.8917
+  EfficientNetB0 epoch 4: 27.0s  loss=0.5956  val_loss=0.6589  acc=0.9274  val_acc=0.9101
+  EfficientNetB0 epoch 5: 27.4s  loss=0.5573  val_loss=0.5814  acc=0.9322  val_acc=0.9167
+  EfficientNetB0 epoch 6: 31.9s  loss=0.4863  val_loss=0.5473  acc=0.9349  val_acc=0.9278
+  EfficientNetB0 epoch 7: 34.6s  loss=0.4434  val_loss=0.5208  acc=0.9403  val_acc=0.9189
+  EfficientNetB0 epoch 8: 30.0s  loss=0.4127  val_loss=0.5116  acc=0.9397  val_acc=0.9278
+  EfficientNetB0 epoch 9: 33.4s  loss=0.4165  val_loss=0.5243  acc=0.9340  val_acc=0.9027
+  EfficientNetB0 epoch 10: 34.7s  loss=0.4049  val_loss=0.5661  acc=0.9331  val_acc=0.8939
+  EfficientNetB0 epoch 11: 31.9s  loss=0.4005  val_loss=0.4605  acc=0.9320  val_acc=0.9241
+  EfficientNetB0 epoch 12: 27.7s  loss=0.3747  val_loss=0.4551  acc=0.9388  val_acc=0.9175
+  EfficientNetB0 epoch 13: 29.3s  loss=0.3472  val_loss=0.4949  acc=0.9401  val_acc=0.8968
+  EfficientNetB0 epoch 14: 33.7s  loss=0.3290  val_loss=0.4248  acc=0.9405  val_acc=0.9219
+  EfficientNetB0 epoch 15: 32.9s  loss=0.3269  val_loss=0.4074  acc=0.9425  val_acc=0.9226
+  EfficientNetB0 epoch 16: 31.2s  loss=0.3516  val_loss=0.4167  acc=0.9344  val_acc=0.9204
+  EfficientNetB0 epoch 17: 31.6s  loss=0.3426  val_loss=0.4166  acc=0.9348  val_acc=0.9167
+  EfficientNetB0 epoch 18: 32.5s  loss=0.3468  val_loss=0.4176  acc=0.9383  val_acc=0.9204
+  EfficientNetB0 epoch 19: 32.0s  loss=0.3449  val_loss=0.4328  acc=0.9373  val_acc=0.9204
+  EfficientNetB0 epoch 20: 28.0s  loss=0.3434  val_loss=0.4210  acc=0.9403  val_acc=0.9167
+  EfficientNetB0 epoch 21: 28.6s  loss=0.3340  val_loss=0.3929  acc=0.9408  val_acc=0.9352
+  EfficientNetB0 epoch 22: 28.8s  loss=0.3162  val_loss=0.3916  acc=0.9408  val_acc=0.9270
+  EfficientNetB0 epoch 23: 32.6s  loss=0.3052  val_loss=0.4222  acc=0.9396  val_acc=0.9086
+  EfficientNetB0 epoch 24: 31.6s  loss=0.3143  val_loss=0.4237  acc=0.9372  val_acc=0.9160
+  EfficientNetB0 epoch 25: 29.4s  loss=0.3048  val_loss=0.4616  acc=0.9429  val_acc=0.8939
+  EfficientNetB0 epoch 26: 32.0s  loss=0.3041  val_loss=0.4771  acc=0.9410  val_acc=0.8902
+  EfficientNetB0 epoch 27: 30.9s  loss=0.3188  val_loss=0.4887  acc=0.9416  val_acc=0.8946
+  EfficientNetB0 epoch 28: 29.0s  loss=0.3328  val_loss=0.3955  acc=0.9366  val_acc=0.9278
+  EfficientNetB0 epoch 29: 29.9s  loss=0.2977  val_loss=0.4120  acc=0.9486  val_acc=0.9175
+  EfficientNetB0 epoch 30: 28.6s  loss=0.3326  val_loss=0.4188  acc=0.9373  val_acc=0.9300
+EfficientNetB0 finished in 15.5 min; best validation loss at epoch 22
+  train  precision=0.9496  recall=0.9713  f1=0.9594  auc=0.9987  acc=0.9674
+  val    precision=0.8673  recall=0.9085  f1=0.8830  auc=0.9845  acc=0.9270
+  test   precision=0.8712  recall=0.9200  f1=0.8905  auc=0.9918  acc=0.9169
+Building ResNet50 with ImageNet weights
+  penultimate features: 2048-d from 'avg_pool'
+  trainable parameters: 526,855    frozen parameters: 23,588,224
+  freeze check passed: backbone weights are unchanged after one optimizer step
+  class weights: buildings=2.00, desert=0.50, forest=17.23, glacier=0.97, mountain=0.67, sea=0.65, street=2.66
+  ResNet50 epoch 1: 38.3s  loss=0.9424  val_loss=0.8426  acc=0.8574  val_acc=0.8836
+  ResNet50 epoch 2: 36.0s  loss=0.7378  val_loss=0.6951  acc=0.9001  val_acc=0.9130
+  ResNet50 epoch 3: 36.7s  loss=0.6135  val_loss=0.6218  acc=0.9176  val_acc=0.9197
+  ResNet50 epoch 4: 36.7s  loss=0.5175  val_loss=0.5253  acc=0.9290  val_acc=0.9270
+  ResNet50 epoch 5: 36.3s  loss=0.4599  val_loss=0.4974  acc=0.9324  val_acc=0.9300
+  ResNet50 epoch 6: 36.0s  loss=0.3952  val_loss=0.4831  acc=0.9431  val_acc=0.9248
+  ResNet50 epoch 7: 36.4s  loss=0.3697  val_loss=0.4905  acc=0.9416  val_acc=0.9160
+  ResNet50 epoch 8: 35.4s  loss=0.3644  val_loss=0.4330  acc=0.9373  val_acc=0.9204
+  ResNet50 epoch 9: 34.7s  loss=0.3738  val_loss=0.4654  acc=0.9329  val_acc=0.9234
+  ResNet50 epoch 10: 35.9s  loss=0.3467  val_loss=0.4743  acc=0.9407  val_acc=0.9130
+  ResNet50 epoch 11: 33.6s  loss=0.3305  val_loss=0.4561  acc=0.9386  val_acc=0.9116
+  ResNet50 epoch 12: 33.4s  loss=0.3157  val_loss=0.4216  acc=0.9407  val_acc=0.9241
+  ResNet50 epoch 13: 33.6s  loss=0.3330  val_loss=0.5596  acc=0.9348  val_acc=0.8880
+  ResNet50 epoch 14: 33.6s  loss=0.3277  val_loss=0.4034  acc=0.9401  val_acc=0.9234
+  ResNet50 epoch 15: 33.6s  loss=0.3014  val_loss=0.3957  acc=0.9401  val_acc=0.9197
+  ResNet50 epoch 16: 33.6s  loss=0.3265  val_loss=0.4035  acc=0.9292  val_acc=0.9211
+  ResNet50 epoch 17: 33.7s  loss=0.2942  val_loss=0.3959  acc=0.9412  val_acc=0.9167
+  ResNet50 epoch 18: 33.7s  loss=0.3008  val_loss=0.4199  acc=0.9377  val_acc=0.9108
+  ResNet50 epoch 19: 33.7s  loss=0.3022  val_loss=0.4101  acc=0.9414  val_acc=0.9116
+  ResNet50 epoch 20: 33.8s  loss=0.3182  val_loss=0.3670  acc=0.9353  val_acc=0.9293
+  ResNet50 epoch 21: 33.9s  loss=0.3224  val_loss=0.3832  acc=0.9355  val_acc=0.9300
+  ResNet50 epoch 22: 33.9s  loss=0.3193  val_loss=0.4152  acc=0.9366  val_acc=0.9226
+  ResNet50 epoch 23: 34.0s  loss=0.2987  val_loss=0.4057  acc=0.9407  val_acc=0.9204
+  ResNet50 epoch 24: 33.9s  loss=0.2898  val_loss=0.3732  acc=0.9412  val_acc=0.9263
+  ResNet50 epoch 25: 33.9s  loss=0.2867  val_loss=0.3732  acc=0.9392  val_acc=0.9300
+  ResNet50 epoch 26: 33.9s  loss=0.2825  val_loss=0.3977  acc=0.9407  val_acc=0.9094
+  ResNet50 epoch 27: 33.8s  loss=0.2925  val_loss=0.3743  acc=0.9418  val_acc=0.9263
+  ResNet50 epoch 28: 33.8s  loss=0.2883  val_loss=0.3744  acc=0.9414  val_acc=0.9285
+  ResNet50 epoch 29: 33.8s  loss=0.3233  val_loss=0.4298  acc=0.9419  val_acc=0.9211
+  ResNet50 epoch 30: 33.6s  loss=0.2949  val_loss=0.4072  acc=0.9408  val_acc=0.9241
+  ResNet50 epoch 31: 37.5s  loss=0.3148  val_loss=0.3774  acc=0.9355  val_acc=0.9263
+  ResNet50 epoch 32: 36.4s  loss=0.2813  val_loss=0.3792  acc=0.9421  val_acc=0.9211
+  ResNet50 epoch 33: 36.4s  loss=0.2640  val_loss=0.3730  acc=0.9454  val_acc=0.9219
+  ResNet50 epoch 34: 38.7s  loss=0.2835  val_loss=0.3803  acc=0.9403  val_acc=0.9189
+  ResNet50 epoch 35: 37.5s  loss=0.2672  val_loss=0.4553  acc=0.9469  val_acc=0.8968
+  ResNet50 epoch 36: 38.5s  loss=0.2860  val_loss=0.3794  acc=0.9349  val_acc=0.9108
+  ResNet50 epoch 37: 37.9s  loss=0.2734  val_loss=0.3547  acc=0.9418  val_acc=0.9285
+  ResNet50 epoch 38: 39.0s  loss=0.2700  val_loss=0.3361  acc=0.9410  val_acc=0.9315
+  ResNet50 epoch 39: 38.2s  loss=0.2598  val_loss=0.3516  acc=0.9440  val_acc=0.9256
+  ResNet50 epoch 40: 37.5s  loss=0.2939  val_loss=0.4461  acc=0.9383  val_acc=0.8917
+  ResNet50 epoch 41: 36.6s  loss=0.2846  val_loss=0.3702  acc=0.9412  val_acc=0.9219
+  ResNet50 epoch 42: 37.2s  loss=0.3163  val_loss=0.5929  acc=0.9344  val_acc=0.8740
+  ResNet50 epoch 43: 37.3s  loss=0.3118  val_loss=0.3903  acc=0.9355  val_acc=0.9182
+  ResNet50 epoch 44: 37.1s  loss=0.2699  val_loss=0.3870  acc=0.9462  val_acc=0.9263
+  ResNet50 epoch 45: 37.1s  loss=0.2749  val_loss=0.3741  acc=0.9394  val_acc=0.9234
+  ResNet50 epoch 46: 37.3s  loss=0.2536  val_loss=0.3766  acc=0.9458  val_acc=0.9211
+ResNet50 finished in 27.3 min; best validation loss at epoch 38
+  train  precision=0.9517  recall=0.9695  f1=0.9600  auc=0.9987  acc=0.9642
+  val    precision=0.8830  recall=0.9136  f1=0.8962  auc=0.9825  acc=0.9315
+  test   precision=0.9073  recall=0.9256  f1=0.9156  auc=0.9933  acc=0.9246
+Building ResNet101 with ImageNet weights
+  penultimate features: 2048-d from 'avg_pool'
+  trainable parameters: 526,855    frozen parameters: 42,658,688
+  freeze check passed: backbone weights are unchanged after one optimizer step
+  class weights: buildings=2.00, desert=0.50, forest=17.23, glacier=0.97, mountain=0.67, sea=0.65, street=2.66
+  ResNet101 epoch 1: 48.2s  loss=0.9135  val_loss=0.7215  acc=0.8623  val_acc=0.9270
+  ResNet101 epoch 2: 48.3s  loss=0.6819  val_loss=0.6302  acc=0.9137  val_acc=0.9270
+  ResNet101 epoch 3: 47.9s  loss=0.5787  val_loss=0.6065  acc=0.9231  val_acc=0.9167
+  ResNet101 epoch 4: 47.4s  loss=0.4790  val_loss=0.5250  acc=0.9348  val_acc=0.9300
+  ResNet101 epoch 5: 43.6s  loss=0.4531  val_loss=0.4881  acc=0.9287  val_acc=0.9344
+  ResNet101 epoch 6: 43.4s  loss=0.3995  val_loss=0.4608  acc=0.9335  val_acc=0.9300
+  ResNet101 epoch 7: 43.5s  loss=0.3679  val_loss=0.4417  acc=0.9410  val_acc=0.9278
+  ResNet101 epoch 8: 43.4s  loss=0.3722  val_loss=0.4396  acc=0.9379  val_acc=0.9322
+  ResNet101 epoch 9: 43.5s  loss=0.3528  val_loss=0.4218  acc=0.9408  val_acc=0.9234
+  ResNet101 epoch 10: 43.5s  loss=0.3322  val_loss=0.6283  acc=0.9360  val_acc=0.8548
+  ResNet101 epoch 11: 43.5s  loss=0.3428  val_loss=0.3985  acc=0.9338  val_acc=0.9278
+  ResNet101 epoch 12: 43.3s  loss=0.3093  val_loss=0.3884  acc=0.9425  val_acc=0.9234
+  ResNet101 epoch 13: 43.5s  loss=0.3016  val_loss=0.4035  acc=0.9388  val_acc=0.9256
+  ResNet101 epoch 14: 43.3s  loss=0.2973  val_loss=0.3971  acc=0.9396  val_acc=0.9241
+  ResNet101 epoch 15: 43.3s  loss=0.2927  val_loss=0.3815  acc=0.9423  val_acc=0.9278
+  ResNet101 epoch 16: 43.2s  loss=0.3094  val_loss=0.3887  acc=0.9359  val_acc=0.9263
+  ResNet101 epoch 17: 43.2s  loss=0.2898  val_loss=0.4078  acc=0.9362  val_acc=0.9153
+  ResNet101 epoch 18: 43.1s  loss=0.3025  val_loss=0.3790  acc=0.9396  val_acc=0.9248
+  ResNet101 epoch 19: 43.1s  loss=0.2781  val_loss=0.3617  acc=0.9477  val_acc=0.9352
+  ResNet101 epoch 20: 43.3s  loss=0.2921  val_loss=0.3845  acc=0.9432  val_acc=0.9219
+  ResNet101 epoch 21: 43.4s  loss=0.3225  val_loss=0.4239  acc=0.9373  val_acc=0.9138
+  ResNet101 epoch 22: 43.4s  loss=0.3069  val_loss=0.4071  acc=0.9429  val_acc=0.9219
+  ResNet101 epoch 23: 43.3s  loss=0.3119  val_loss=0.3881  acc=0.9331  val_acc=0.9337
+  ResNet101 epoch 24: 43.3s  loss=0.2989  val_loss=0.3815  acc=0.9377  val_acc=0.9344
+  ResNet101 epoch 25: 43.2s  loss=0.2824  val_loss=0.3773  acc=0.9429  val_acc=0.9145
+  ResNet101 epoch 26: 43.2s  loss=0.2772  val_loss=0.3798  acc=0.9421  val_acc=0.9241
+  ResNet101 epoch 27: 43.3s  loss=0.2815  val_loss=0.3646  acc=0.9447  val_acc=0.9293
+  ResNet101 epoch 28: 43.1s  loss=0.3009  val_loss=0.3763  acc=0.9397  val_acc=0.9359
+  ResNet101 epoch 29: 43.2s  loss=0.2710  val_loss=0.3841  acc=0.9447  val_acc=0.9248
+  ResNet101 epoch 30: 43.0s  loss=0.2961  val_loss=0.3835  acc=0.9370  val_acc=0.9315
+  ResNet101 epoch 31: 43.0s  loss=0.2854  val_loss=0.3768  acc=0.9418  val_acc=0.9219
+  ResNet101 epoch 32: 43.1s  loss=0.2777  val_loss=0.3846  acc=0.9407  val_acc=0.9160
+  ResNet101 epoch 33: 43.1s  loss=0.2814  val_loss=0.3762  acc=0.9412  val_acc=0.9285
+  ResNet101 epoch 34: 43.3s  loss=0.2678  val_loss=0.4033  acc=0.9467  val_acc=0.9182
+  ResNet101 epoch 35: 42.9s  loss=0.2597  val_loss=0.3795  acc=0.9489  val_acc=0.9248
+ResNet101 finished in 25.6 min; best validation loss at epoch 19
+  train  precision=0.9617  recall=0.9675  f1=0.9643  auc=0.9987  acc=0.9635
+  val    precision=0.8949  recall=0.9107  f1=0.9019  auc=0.9860  acc=0.9293
+  test   precision=0.9324  recall=0.9337  f1=0.9330  auc=0.9941  acc=0.9351
+Building VGG16 with ImageNet weights
+  penultimate features: 4096-d from 'fc2'
+  trainable parameters: 1,051,143    frozen parameters: 134,261,056
+  freeze check passed: backbone weights are unchanged after one optimizer step
+  class weights: buildings=2.00, desert=0.50, forest=17.23, glacier=0.97, mountain=0.67, sea=0.65, street=2.66
+  VGG16 epoch 1: 44.3s  loss=1.0108  val_loss=0.8154  acc=0.8402  val_acc=0.9013
+  VGG16 epoch 2: 39.3s  loss=0.7767  val_loss=0.7453  acc=0.8819  val_acc=0.8924
+  VGG16 epoch 3: 39.3s  loss=0.6715  val_loss=0.6663  acc=0.8905  val_acc=0.8968
+  VGG16 epoch 4: 39.3s  loss=0.5845  val_loss=0.6030  acc=0.9042  val_acc=0.8983
+  VGG16 epoch 5: 39.3s  loss=0.5401  val_loss=0.5793  acc=0.9055  val_acc=0.8961
+  VGG16 epoch 6: 39.4s  loss=0.4743  val_loss=0.5307  acc=0.9115  val_acc=0.8976
+  VGG16 epoch 7: 39.2s  loss=0.4893  val_loss=0.5074  acc=0.9038  val_acc=0.9130
+  VGG16 epoch 8: 39.3s  loss=0.4631  val_loss=0.5195  acc=0.9034  val_acc=0.9035
+  VGG16 epoch 9: 39.4s  loss=0.4236  val_loss=0.4701  acc=0.9114  val_acc=0.9064
+  VGG16 epoch 10: 39.3s  loss=0.4136  val_loss=0.4783  acc=0.9134  val_acc=0.9079
+  VGG16 epoch 11: 39.2s  loss=0.4897  val_loss=0.4746  acc=0.8990  val_acc=0.9153
+  VGG16 epoch 12: 39.3s  loss=0.4473  val_loss=0.4756  acc=0.9064  val_acc=0.9027
+  VGG16 epoch 13: 39.3s  loss=0.4262  val_loss=0.4539  acc=0.9084  val_acc=0.9057
+  VGG16 epoch 14: 39.4s  loss=0.4205  val_loss=0.4601  acc=0.9093  val_acc=0.9153
+  VGG16 epoch 15: 39.3s  loss=0.4036  val_loss=0.4702  acc=0.9134  val_acc=0.8998
+  VGG16 epoch 16: 39.2s  loss=0.4184  val_loss=0.4805  acc=0.9064  val_acc=0.9064
+  VGG16 epoch 17: 39.3s  loss=0.4067  val_loss=0.4360  acc=0.9101  val_acc=0.9138
+  VGG16 epoch 18: 39.1s  loss=0.3866  val_loss=0.4518  acc=0.9136  val_acc=0.9094
+  VGG16 epoch 19: 39.3s  loss=0.4369  val_loss=0.4529  acc=0.9088  val_acc=0.9130
+  VGG16 epoch 20: 39.4s  loss=0.4203  val_loss=0.5202  acc=0.9093  val_acc=0.8755
+  VGG16 epoch 21: 39.8s  loss=0.3996  val_loss=0.4285  acc=0.9141  val_acc=0.9116
+  VGG16 epoch 22: 39.3s  loss=0.3904  val_loss=0.4702  acc=0.9169  val_acc=0.9101
+  VGG16 epoch 23: 39.2s  loss=0.4073  val_loss=0.4552  acc=0.9095  val_acc=0.9013
+  VGG16 epoch 24: 39.1s  loss=0.3998  val_loss=0.6371  acc=0.9075  val_acc=0.8452
+  VGG16 epoch 25: 39.2s  loss=0.4090  val_loss=0.4661  acc=0.9090  val_acc=0.9042
+  VGG16 epoch 26: 39.3s  loss=0.4001  val_loss=0.5286  acc=0.9137  val_acc=0.8755
+  VGG16 epoch 27: 39.3s  loss=0.4416  val_loss=0.4438  acc=0.9018  val_acc=0.9138
+  VGG16 epoch 28: 39.5s  loss=0.3904  val_loss=0.4187  acc=0.9167  val_acc=0.9094
+  VGG16 epoch 29: 39.3s  loss=0.4303  val_loss=0.4823  acc=0.9071  val_acc=0.8983
+  VGG16 epoch 30: 39.2s  loss=0.3938  val_loss=0.4279  acc=0.9152  val_acc=0.9116
+  VGG16 epoch 31: 39.3s  loss=0.3712  val_loss=0.4730  acc=0.9099  val_acc=0.8843
+  VGG16 epoch 32: 39.3s  loss=0.4113  val_loss=0.5236  acc=0.9134  val_acc=0.8880
+  VGG16 epoch 33: 39.2s  loss=0.4175  val_loss=0.5125  acc=0.9101  val_acc=0.8909
+  VGG16 epoch 34: 39.4s  loss=0.3849  val_loss=0.4727  acc=0.9141  val_acc=0.8976
+  VGG16 epoch 35: 39.4s  loss=0.3649  val_loss=0.4792  acc=0.9161  val_acc=0.8873
+  VGG16 epoch 36: 39.4s  loss=0.3492  val_loss=0.3855  acc=0.9163  val_acc=0.9167
+  VGG16 epoch 37: 39.2s  loss=0.3412  val_loss=0.4060  acc=0.9156  val_acc=0.9086
+  VGG16 epoch 38: 39.3s  loss=0.3648  val_loss=0.4016  acc=0.9169  val_acc=0.9145
+  VGG16 epoch 39: 39.3s  loss=0.3634  val_loss=0.4025  acc=0.9128  val_acc=0.9079
+  VGG16 epoch 40: 39.4s  loss=0.3518  val_loss=0.4525  acc=0.9154  val_acc=0.8961
+  VGG16 epoch 41: 39.4s  loss=0.3601  val_loss=0.4317  acc=0.9134  val_acc=0.9079
+  VGG16 epoch 42: 39.5s  loss=0.3842  val_loss=0.4310  acc=0.9080  val_acc=0.9108
+  VGG16 epoch 43: 39.7s  loss=0.3560  val_loss=0.4101  acc=0.9173  val_acc=0.9138
+  VGG16 epoch 44: 39.6s  loss=0.3387  val_loss=0.4460  acc=0.9169  val_acc=0.9020
+VGG16 finished in 28.9 min; best validation loss at epoch 36
+  train  precision=0.8903  recall=0.9501  f1=0.9102  auc=0.9968  acc=0.9449
+  val    precision=0.8478  recall=0.8882  f1=0.8606  auc=0.9892  acc=0.9167
+  test   precision=0.8284  recall=0.8967  f1=0.8438  auc=0.9914  acc=0.9015
+Comparison figures written
+All requested models are complete
+========================================================================
+Start 2026-12-07 02:05:23  device=NVIDIA GeForce RTX 4060 Laptop GPU
+Loading cached train arrays (6783 images)
+Loading cached test arrays (1432 images)
+Class counts (train / val / test), val is 20% of each training class:
+  buildings     388    97   106
+  desert       1556   389   396
+  forest         45    11     8
+  glacier       800   200   231
+  mountain     1159   290   290
+  sea          1187   297   325
+  street        291    73    76
+Building ResNet101 with ImageNet weights
+  penultimate features: 2048-d from 'avg_pool'
+  trainable parameters: 526,855    frozen parameters: 42,658,688
+  freeze check passed: backbone weights are unchanged after one optimizer step
+  class weights: buildings=2.00, desert=0.50, forest=17.23, glacier=0.97, mountain=0.67, sea=0.65, street=2.66
+  ResNet101 epoch 1: 43.3s  loss=0.9116  val_loss=0.7248  acc=0.8633  val_acc=0.9197
+  ResNet101 epoch 2: 42.1s  loss=0.6989  val_loss=0.6534  acc=0.9069  val_acc=0.9219
+  ResNet101 epoch 3: 42.0s  loss=0.5955  val_loss=0.5802  acc=0.9208  val_acc=0.9270
+  ResNet101 epoch 4: 42.2s  loss=0.4865  val_loss=0.5198  acc=0.9359  val_acc=0.9329
+  ResNet101 epoch 5: 42.1s  loss=0.4404  val_loss=0.4775  acc=0.9318  val_acc=0.9241
+  ResNet101 epoch 6: 42.2s  loss=0.3966  val_loss=0.4643  acc=0.9366  val_acc=0.9329
+  ResNet101 epoch 7: 42.2s  loss=0.3712  val_loss=0.4241  acc=0.9396  val_acc=0.9322
+  ResNet101 epoch 8: 42.2s  loss=0.3556  val_loss=0.4459  acc=0.9372  val_acc=0.9293
+  ResNet101 epoch 9: 42.3s  loss=0.3560  val_loss=0.4259  acc=0.9386  val_acc=0.9145
+  ResNet101 epoch 10: 42.2s  loss=0.3252  val_loss=0.4481  acc=0.9388  val_acc=0.9042
+  ResNet101 epoch 11: 42.2s  loss=0.3306  val_loss=0.3935  acc=0.9370  val_acc=0.9315
+  ResNet101 epoch 12: 42.3s  loss=0.2886  val_loss=0.3917  acc=0.9440  val_acc=0.9270
+  ResNet101 epoch 13: 42.4s  loss=0.3106  val_loss=0.4227  acc=0.9366  val_acc=0.9189
+  ResNet101 epoch 14: 42.2s  loss=0.3305  val_loss=0.4138  acc=0.9390  val_acc=0.9256
+  ResNet101 epoch 15: 42.3s  loss=0.2925  val_loss=0.3759  acc=0.9440  val_acc=0.9352
+  ResNet101 epoch 16: 42.3s  loss=0.3026  val_loss=0.3766  acc=0.9388  val_acc=0.9329
+  ResNet101 epoch 17: 42.5s  loss=0.2818  val_loss=0.3766  acc=0.9412  val_acc=0.9204
+  ResNet101 epoch 18: 42.3s  loss=0.3085  val_loss=0.4707  acc=0.9394  val_acc=0.8946
+  ResNet101 epoch 19: 42.3s  loss=0.2998  val_loss=0.3898  acc=0.9414  val_acc=0.9278
+  ResNet101 epoch 20: 42.3s  loss=0.2854  val_loss=0.3998  acc=0.9443  val_acc=0.9138
+  ResNet101 epoch 21: 42.3s  loss=0.3070  val_loss=0.4128  acc=0.9375  val_acc=0.9167
+  ResNet101 epoch 22: 42.4s  loss=0.2951  val_loss=0.3872  acc=0.9410  val_acc=0.9278
+  ResNet101 epoch 23: 42.3s  loss=0.2992  val_loss=0.3714  acc=0.9348  val_acc=0.9329
+  ResNet101 epoch 24: 42.0s  loss=0.2962  val_loss=0.4050  acc=0.9390  val_acc=0.9256
+  ResNet101 epoch 25: 41.9s  loss=0.2995  val_loss=0.3857  acc=0.9416  val_acc=0.9182
+  ResNet101 epoch 26: 41.7s  loss=0.2811  val_loss=0.4170  acc=0.9449  val_acc=0.9064
+  ResNet101 epoch 27: 41.7s  loss=0.2848  val_loss=0.3685  acc=0.9427  val_acc=0.9300
+  ResNet101 epoch 28: 41.8s  loss=0.2737  val_loss=0.3881  acc=0.9431  val_acc=0.9189
+  ResNet101 epoch 29: 41.7s  loss=0.2765  val_loss=0.3662  acc=0.9478  val_acc=0.9352
+  ResNet101 epoch 30: 41.8s  loss=0.2788  val_loss=0.3800  acc=0.9408  val_acc=0.9278
+  ResNet101 epoch 31: 41.7s  loss=0.2680  val_loss=0.4045  acc=0.9431  val_acc=0.9101
+  ResNet101 epoch 32: 41.7s  loss=0.2939  val_loss=0.3712  acc=0.9397  val_acc=0.9234
+  ResNet101 epoch 33: 41.6s  loss=0.3238  val_loss=0.3838  acc=0.9360  val_acc=0.9293
+  ResNet101 epoch 34: 41.7s  loss=0.2848  val_loss=0.3600  acc=0.9431  val_acc=0.9329
+  ResNet101 epoch 35: 41.8s  loss=0.2634  val_loss=0.3761  acc=0.9506  val_acc=0.9189
+  ResNet101 epoch 36: 41.8s  loss=0.2709  val_loss=0.3469  acc=0.9431  val_acc=0.9322
+  ResNet101 epoch 37: 41.7s  loss=0.2589  val_loss=0.3862  acc=0.9478  val_acc=0.9160
+  ResNet101 epoch 38: 41.7s  loss=0.2701  val_loss=0.3807  acc=0.9443  val_acc=0.9130
+  ResNet101 epoch 39: 41.6s  loss=0.2532  val_loss=0.3740  acc=0.9477  val_acc=0.9248
+  ResNet101 epoch 40: 41.7s  loss=0.2662  val_loss=0.4172  acc=0.9431  val_acc=0.9204
+  ResNet101 epoch 41: 41.6s  loss=0.2599  val_loss=0.3554  acc=0.9425  val_acc=0.9263
+  ResNet101 epoch 42: 41.8s  loss=0.2557  val_loss=0.3491  acc=0.9467  val_acc=0.9322
+  ResNet101 epoch 43: 41.6s  loss=0.2578  val_loss=0.3478  acc=0.9484  val_acc=0.9293
+  ResNet101 epoch 44: 41.6s  loss=0.2538  val_loss=0.3979  acc=0.9489  val_acc=0.9094
+ResNet101 finished in 30.9 min; restored epoch 36 with validation loss 0.3469
+  train  precision=0.9381  recall=0.9683  f1=0.9511  auc=0.9985  acc=0.9641
+  val    precision=0.8975  recall=0.9089  f1=0.9022  auc=0.9858  acc=0.9322
+  test   precision=0.8792  recall=0.9231  f1=0.8960  auc=0.9936  acc=0.9232
+Comparison figures written
+All requested models are complete

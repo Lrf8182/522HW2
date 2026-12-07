@@ -1,0 +1,28 @@
+{
+  "ranking_by_test_macro_f1": [
+    {
+      "model": "ResNet50",
+      "test_f1_macro": 0.9156043853324395,
+      "test_auc_macro": 0.9933169430476191,
+      "best_epoch": 38
+    },
+    {
+      "model": "ResNet101",
+      "test_f1_macro": 0.8960330942209024,
+      "test_auc_macro": 0.9935856672287328,
+      "best_epoch": 36
+    },
+    {
+      "model": "EfficientNetB0",
+      "test_f1_macro": 0.8904644925234902,
+      "test_auc_macro": 0.9917621385827579,
+      "best_epoch": 22
+    },
+    {
+      "model": "VGG16",
+      "test_f1_macro": 0.8438450354637215,
+      "test_auc_macro": 0.9913575235092272,
+      "best_epoch": 36
+    }
+  ]
+}
